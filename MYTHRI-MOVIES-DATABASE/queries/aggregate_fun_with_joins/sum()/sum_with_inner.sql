@@ -1,0 +1,23 @@
+/*SUM() – Task 1: INNER JOIN
+Your task: Find the total movie budget for each director using an INNER JOIN.
+
+Use these tables:
+- MYTHRI_MOVIES
+- MYTHRI_DIRECTORS
+Display these columns:
+1. DIRECTOR_NAME
+2. TOTAL_MOVIE_BUDGET
+Conditions:
+1. Use INNER JOIN.
+2. Use the SUM() aggregate function on MOVIE_BUDGET.
+3. Join using DIRECTOR_ID.
+4. Group the result by DIRECTOR_NAME.
+5. Remember: SUM() ignores NULL values.*/
+
+SELECT
+  D.DIRECTOR_NAME,
+  SUM(M.MOVIE_BUDGET) AS TOTAL_MOVIE_BUDGET
+FROM MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_DIRECTORS D
+INNER JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M
+ON D.DIRECTOR_ID = M.DIRECTOR_ID
+GROUP BY D.DIRECTOR_NAME
