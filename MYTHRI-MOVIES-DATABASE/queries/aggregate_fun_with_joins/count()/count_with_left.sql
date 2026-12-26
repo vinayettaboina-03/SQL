@@ -1,0 +1,21 @@
+/*Task 02: COUNT() + LEFT JOIN
+Question:
+
+Find the total number of movies for each director, including directors who have no matching movies.
+
+Display:
+1. DIRECTOR_NAME
+2. TOTAL_MOVIES
+Conditions:
+- Use LEFT JOIN.
+- Use COUNT().
+- Use MYTHRI_DIRECTORS as the left table.
+- Use GROUP BY D.DIRECTOR_NAME.*/
+
+SELECT
+  D.DIRECTOR_NAME,
+  COUNT(M.MOVIE_ID) AS TOTAL_MOVIES
+FROM MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_DIRECTORS D
+LEFT JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M
+ON D.DIRECTOR_ID = M.DIRECTOR_ID
+GROUP BY D.DIRECTOR_NAME

@@ -1,0 +1,22 @@
+/*Task 6: SELF JOIN
+Find the total number of movies for each director using a SELF JOIN on MYTHRI_MOVIES.
+
+Display:
+- DIRECTOR_NAME
+- TOTAL_MOVIES
+Conditions:
+1. Use MYTHRI_MOVIES twice, with aliases M1 and M2.
+2. Join M1 and M2 using DIRECTOR_ID.
+3. Join MYTHRI_DIRECTORS as D to retrieve the director name.
+4. Use COUNT(DISTINCT M1.MOVIE_ID) so each movie is counted only once despite the self-join creating matching pairs.
+5. Group by D.DIRECTOR_NAME.*/
+
+SELECT
+  D.DIRECTOR_NAME,
+  COUNT(DISTINCT M1.MOVIE_ID) AS TOTAL_MOVIES
+FROM MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M1
+JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M2
+ON M1.DIRECTOR_ID = M2.DIRECTOR_ID
+JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_DIRECTORS D
+ON M1.DIRECTOR_ID = D.DIRECTOR_ID
+GROUP BY D.DIRECTOR_NAME

@@ -1,0 +1,21 @@
+/*Task 04: COUNT() + FULL OUTER JOIN
+Question:
+
+Find the total number of movies associated with each director, including all matching and non-matching records from both tables.
+
+Display:
+1. DIRECTOR_NAME
+2. TOTAL_MOVIES
+Conditions:
+- Use FULL OUTER JOIN.
+- Use COUNT(M.MOVIE_ID).
+- Join using DIRECTOR_ID.
+- Use GROUP BY D.DIRECTOR_NAME.*/
+
+SELECT
+  D.DIRECTOR_NAME,
+  COUNT(M.MOVIE_ID) AS TOTAL_MOVIES
+FROM MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_DIRECTORS D
+FULL OUTER JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M
+ON D.DIRECTOR_ID = M.DIRECTOR_ID
+GROUP BY D.DIRECTOR_NAME
