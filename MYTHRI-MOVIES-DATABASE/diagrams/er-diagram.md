@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     MYTHRI_DIRECTORS {
         NUMBER DIRECTOR_ID
@@ -15,3 +16,4 @@ erDiagram
     }
 
     MYTHRI_DIRECTORS ||--o{ MYTHRI_MOVIES : directs
+```
