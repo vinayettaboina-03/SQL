@@ -1,0 +1,27 @@
+/*Task 06: MAX() + SELF JOIN
+Question:
+
+Find the latest release year for each director by comparing movies released by the same director.
+
+Display:
+1. DIRECTOR_NAME
+2. LATEST_RELEASE_YEAR
+Conditions:
+- Use MYTHRI_MOVIES twice with aliases M1 and M2.
+- Perform SELF JOIN using DIRECTOR_ID.
+- Join MYTHRI_DIRECTORS to retrieve director names.
+- Use MAX() aggregate function.
+- Use GROUP BY D.DIRECTOR_NAME.
+Remember:
+- First JOIN: SELF JOIN.
+- Second JOIN: INNER JOIN with the directors table.*/
+
+SELECT
+  D.DIRECTOR_NAME,
+  MAX(M1.RELEASE_YEAR) AS LATEST_RELEASE_YEAR
+FROM MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M1
+JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M2
+ON M1.DIRECTOR_ID = M2.DIRECTOR_ID
+JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_DIRECTORS D
+ON M1.DIRECTOR_ID = D.DIRECTOR_ID
+GROUP BY D.DIRECTOR_NAME

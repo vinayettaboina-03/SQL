@@ -1,0 +1,20 @@
+/*Task 04: MAX() + FULL OUTER JOIN
+Question:
+
+Find the latest movie release year for each director, including all matching and non-matching records from both tables.
+
+Display:
+1. DIRECTOR_NAME
+2. LATEST_RELEASE_YEAR
+Conditions:
+- Use FULL OUTER JOIN.
+- Use MAX().
+- Use GROUP BY D.DIRECTOR_NAME.*/
+
+SELECT
+  D.DIRECTOR_NAME,
+  MAX(M.RELEASE_YEAR) AS LATEST_RELEASE_YEAR
+FROM MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_DIRECTORS D
+FULL JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M
+ON D.DIRECTOR_ID = M.DIRECTOR_ID
+GROUP BY D.DIRECTOR_NAME

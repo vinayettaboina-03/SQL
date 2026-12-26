@@ -1,0 +1,22 @@
+/*Task 02: MAX() with LEFT JOIN
+Question:
+
+Find the latest release year for each director, along with their director name.
+
+Display columns:
+1. DIRECTOR_NAME
+2. LATEST_RELEASE_YEAR
+Conditions:
+- Use LEFT JOIN.
+- Use MAX() aggregate function.
+- Use MYTHRI_DIRECTORS as the left table.
+- Join using DIRECTOR_ID.
+- Use GROUP BY D.DIRECTOR_NAME.*/
+
+SELECT
+  D.DIRECTOR_NAME,
+  MAX(M.RELEASE_YEAR) AS LATEST_RELEASE_YEAR
+FROM MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_DIRECTORS D
+LEFT JOIN MYTHRI_MOVIE_DB.MYTHRI_SCHEMA.MYTHRI_MOVIES M
+ON D.DIRECTOR_ID = M.DIRECTOR_ID
+GROUP BY D.DIRECTOR_NAME
