@@ -1,7 +1,10 @@
 
+## ER Diagram
+
+```mermaid
 erDiagram
-    DEPT ||--o{ EMP : "has"
-    EMP o|--o{ EMP : "manages"
+    DEPT ||--o{ EMP : has
+    EMP o|--o{ EMP : manages
 
     EMP {
         INT empno PK
@@ -25,3 +28,4 @@ erDiagram
         DECIMAL losal
         DECIMAL hisal
     }
+```
