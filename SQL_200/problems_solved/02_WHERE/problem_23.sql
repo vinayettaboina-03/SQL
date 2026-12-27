@@ -1,0 +1,15 @@
+--23) Display the names of the employee who are not working as MANAGERS.
+
+SELECT
+  ENAME AS EMPLOYEE,
+  EMPNO AS EMP_ID
+FROM EMP
+WHERE JOB <> 'MANAGER'
+
+--OR--
+
+SELECT
+  ENAME AS EMPLOYEE,
+  EMPNO AS EMP_ID
+FROM EMP
+WHERE JOB != 'MANAGER'
