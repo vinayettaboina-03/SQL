@@ -1,0 +1,23 @@
+/*
+11) Display the names of employees who are working as clerks,salesman or 
+analyst and drawing a salary more than 3000.
+*/
+
+SELECT 
+   EMPNO AS EMPLOYEE_ID,
+   ENAME AS EMPLOYEE_NAME,
+   JOB AS EMP_JOB,
+   SAL AS EMP_SALARY
+FROM EMP
+WHERE JOB IN ('CLERK', 'SALESMAN', 'ANALYST')
+AND SAL > 3000
+
+--2ND VERSION
+SELECT 
+   EMPNO AS EMPLOYEE_ID,
+   ENAME AS EMPLOYEE_NAME,
+   JOB AS EMP_JOB,
+   SAL AS EMP_SALARY
+FROM EMP
+WHERE (JOB = 'CLERK'OR JOB = 'SALESMAN' OR JOB = 'ANALYST')
+AND SAL > 3000
