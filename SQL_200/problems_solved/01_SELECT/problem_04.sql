@@ -1,4 +1,4 @@
--- 4) Display the name and salary  for all the employees
+-- 04) Display the name and salary  for all the employees
 
 SELECT 
    ename as EMPLOYEE,
