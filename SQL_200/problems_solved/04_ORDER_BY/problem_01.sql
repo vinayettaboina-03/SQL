@@ -1,4 +1,4 @@
-/*35) Display the names of the employee in order of salary i.e the name of 
+/*01) Display the names of the employee in order of salary i.e the name of 
 the employee earning lowest salary    should salary appear first.
 */
 
