@@ -1,4 +1,4 @@
---9) Display the employee number and name  who are earning comm
+--03) Display the employee number and name  who are earning comm
 
 SELECT 
    EMPNO AS EMPLOYEE_ID,
