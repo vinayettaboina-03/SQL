@@ -1,4 +1,4 @@
-/*39) Display the name of the employee along with their annual salary(sal*12).The name of the employee earning highest annual salary should apper first.*/
+/*05) Display the name of the employee along with their annual salary(sal*12).The name of the employee earning highest annual salary should apper first.*/
 
 SELECT
   ENAME AS EMPLOYEE,
