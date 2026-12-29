@@ -1,3 +1,3 @@
---2) Display the depart information from department table
+--02) Display the depart information from department table
 
 SELECT * FROM dept;
