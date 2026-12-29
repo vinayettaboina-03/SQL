@@ -1,4 +1,4 @@
-/*8) Display names who of all the employees are working as clerks and 
+/*02) Display names who of all the employees are working as clerks and 
    Drawing a salary more than 3000.*/
    
 SELECT 
