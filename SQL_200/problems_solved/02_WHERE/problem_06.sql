@@ -1,4 +1,4 @@
-/*12) Display the names of the employees who are working in the company for 
+/*06) Display the names of the employees who are working in the company for 
 the past 5 years;*/
 
 SELECT 
