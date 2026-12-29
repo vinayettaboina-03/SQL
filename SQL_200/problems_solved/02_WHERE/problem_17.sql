@@ -1,4 +1,4 @@
----18) Display the total salary drawn by ANALYST working in depart number 40.
+---17) Display the total salary drawn by ANALYST working in depart number 40.
 
 SELECT 
  SUM(SAL) AS TOTAL_SALARY
