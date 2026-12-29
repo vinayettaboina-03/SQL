@@ -1,4 +1,4 @@
--- 7) Display the names of all the employees who are working in depart number 10.
+-- 01) Display the names of all the employees who are working in depart number 10.
 
 SELECT 
  ename as EMPLOYEE,
