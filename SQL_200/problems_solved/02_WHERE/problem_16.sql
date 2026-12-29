@@ -1,4 +1,4 @@
---23) Display the names of the employee who are not working as MANAGERS.
+--16) Display the names of the employee who are not working as MANAGERS.
 
 SELECT
   ENAME AS EMPLOYEE,
