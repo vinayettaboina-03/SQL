@@ -1,4 +1,4 @@
-/*18) Display the names of employees working in depart number 10 or 20 or 40 
+/*09) Display the names of employees working in depart number 10 or 20 or 40 
 or employees working as CLERKS,SALESMAN or ANALYST.
 */
 
