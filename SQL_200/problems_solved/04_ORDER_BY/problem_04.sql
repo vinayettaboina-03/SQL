@@ -1,4 +1,4 @@
-/*38) Display empno,ename,deptno,sal sort the output first base on name and 
+/*04) Display empno,ename,deptno,sal sort the output first base on name and 
 within name by deptno and with in deptno by sal.
 */
 
