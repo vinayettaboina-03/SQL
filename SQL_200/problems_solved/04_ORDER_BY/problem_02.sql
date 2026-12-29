@@ -1,4 +1,4 @@
---36) Display the names of the employee in descending order of salary
+--02) Display the names of the employee in descending order of salary
 
 SELECT
    ENAME AS EMPLOYEE,
