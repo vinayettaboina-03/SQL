@@ -1,4 +1,4 @@
---3) Display the name and job for all the employees
+--03) Display the name and job for all the employees
 
 SELECT 
    ename as EMPLOYEE,
