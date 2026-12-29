@@ -1,4 +1,4 @@
---19) Display the names of employees whose name starts with alaphabet S.
+--10) Display the names of employees whose name starts with alaphabet S.
 
 SELECT 
  ENAME AS EMPLOYEE
