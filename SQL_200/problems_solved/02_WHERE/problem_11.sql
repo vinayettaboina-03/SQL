@@ -1,4 +1,4 @@
--- 20) Display the Employee names for employees whose name ends with alaphabet S.
+-- 11) Display the Employee names for employees whose name ends with alaphabet S.
 
 SELECT 
  ENAME AS EMPLOYEE
