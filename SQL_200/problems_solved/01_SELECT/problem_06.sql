@@ -1,4 +1,4 @@
---6)Display the employee name and annual salary for all employees.
+--06)Display the employee name and annual salary for all employees.
 
 SELECT
   ename as EMPLOYEE,
