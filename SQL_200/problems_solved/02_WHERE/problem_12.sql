@@ -1,4 +1,4 @@
-/*21) Display the names of employees whose names have second alphabet A in 
+/*12) Display the names of employees whose names have second alphabet A in 
 their names.*/
 
 
