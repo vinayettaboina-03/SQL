@@ -1,5 +1,5 @@
 /*
-11) Display the names of employees who are working as clerks,salesman or 
+05) Display the names of employees who are working as clerks,salesman or 
 analyst and drawing a salary more than 3000.
 */
 
