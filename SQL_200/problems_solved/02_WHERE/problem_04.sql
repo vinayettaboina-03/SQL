@@ -1,4 +1,4 @@
---10) Display the employee number and name  who do not earn any comm.
+--04) Display the employee number and name  who do not earn any comm.
 
 SELECT 
    EMPNO AS EMPLOYEE_ID,
