@@ -1,4 +1,4 @@
-/*40) Display name,salary,hra,pf,da,total salary for each employee. The 
+/*07) Display name,salary,hra,pf,da,total salary for each employee. The 
 output should be in the order of total salary,hra 15% of salary,da 10% of salary,pf 5% 
 salary,total salary will be(salary+hra+da)-pf.*/
 
