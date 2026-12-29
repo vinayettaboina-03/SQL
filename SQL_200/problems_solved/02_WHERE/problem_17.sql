@@ -1,4 +1,4 @@
-/*24) Display the names of the employee who are not working as SALESMAN OR 
+/*17) Display the names of the employee who are not working as SALESMAN OR 
 CLERK OR ANALYST. 
 */
 
