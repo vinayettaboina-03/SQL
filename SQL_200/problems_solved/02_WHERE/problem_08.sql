@@ -1,4 +1,4 @@
---14) Display current Date.
+--08) Display current Date.
 
 SELECT
   CURRENT_DATE()
