@@ -1,0 +1,10 @@
+--02) Display the employee names who are working in Chicago.
+
+SELECT
+  E.EMPNO AS EMP_ID,
+  E.ENAME AS EMPLOYEE,
+  D.DNAME AS DEPARTMENT
+FROM DEPT D
+INNER JOIN EMP E
+ON D.DEPTNO = E.DEPTNO
+WHERE D.LOCATION = 'Chicago'
